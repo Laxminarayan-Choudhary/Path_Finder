@@ -1,70 +1,121 @@
-# 🧭 Pathfinding Visualizer (React + C++ WebAssembly)
+# 🧭 Pathfinding Visualizer
 
-🚀 [Live Demo](https://path-finder-henna.vercel.app/)
+A modern and interactive **Pathfinding Visualizer** built using **React** and **C++ WebAssembly (WASM)**. This project demonstrates how popular graph search algorithms work through real-time visualization while leveraging WebAssembly for fast algorithm execution inside the browser.
 
-A high-performance pathfinding visualizer built with **React** and **C++ compiled to WebAssembly (WASM)**.
+## 🚀 Live Demo
 
-Unlike normal visualizers that run algorithms in JavaScript, this project executes core graph algorithms in **C++ inside the browser**, making it faster and more system-oriented.
-
----
-
-# ⚡ What Makes This Different
-
-Most pathfinding visualizers:
-- Use only JavaScript
-- Focus only on UI animations
-- Do not handle performance at scale
-
-This project:
-- Uses **C++ (WASM)** for algorithm execution
-- Has **hybrid architecture (React + JS + WASM)**
-- Supports large grid performance efficiently
-- Clearly separates UI and computation logic
+👉 https://your-vercel-link.vercel.app
 
 ---
 
-# 🧠 Algorithms Implemented
+## ✨ Features
 
-- BFS (Shortest path in unweighted grid)
-- DFS (Exploration based)
-- Dijkstra’s Algorithm (Weighted shortest path)
-- A* Search (Heuristic based optimal search)
-- Greedy Best First Search (Fast heuristic search)
-- **Bidirectional BFS (optimized BFS from both ends)**
-
----
-
-# 🧱 Features
-
-- Click & drag wall drawing
+- Interactive grid-based interface
+- Draw and erase walls with mouse
+- Move Start and End nodes
 - Random maze generation
-- Clear grid option
-- Start and end node selection
-- Step-by-step visualization
-- Animated path tracking
+- Clear grid and reset options
+- Smooth visualization animations
+- Fast algorithm execution using C++ WebAssembly
+- Responsive UI
 
 ---
 
-# 🏗️ Architecture
+## 🧠 Algorithms Implemented
 
-React UI  
-→ JavaScript Controller  
-→ WebAssembly (C++ Algorithms)  
-→ Returns visited nodes + path  
-→ React animation system
-
----
-
-# 🚀 Key Idea
-
-This project demonstrates:
-- Graph algorithms in real-world usage
-- Trade-offs between BFS, DFS, Dijkstra, A*, Greedy, Bidirectional BFS
-- High-performance execution using WebAssembly in browser
+- Breadth First Search (BFS)
+- Depth First Search (DFS)
+- Dijkstra's Algorithm
+- A* Search
+- Greedy Best First Search
+- Bidirectional BFS
 
 ---
 
-# 👨‍💻 Author
+## 🏗️ Tech Stack
 
-Aashish Choudhary  
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github&style=flat&logoColor=white)](https://github.com/aashishchoudhary14)
+- React.js
+- C++
+- WebAssembly (WASM)
+- JavaScript
+- CSS
+- Vite
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+├── components/
+├── hooks/
+├── utils/
+├── wasm/
+├── styles/
+└── App.jsx
+```
+
+---
+
+## ⚡ Why WebAssembly?
+
+Instead of executing graph algorithms entirely in JavaScript, the computational logic is written in **C++** and compiled to **WebAssembly**, providing:
+
+- Faster execution
+- Better scalability on larger grids
+- Separation of UI and computation
+- Near-native browser performance
+
+---
+
+## 📸 Preview
+
+> Add screenshots or GIFs here.
+
+---
+
+## 🛠️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/Laxminarayan-Choudhary/Path_Finder.git
+```
+
+Navigate to the project
+
+```bash
+cd Path_Finder
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Laxminarayan Choudhary**
+
+- GitHub: https://github.com/Laxminarayan-Choudhary
